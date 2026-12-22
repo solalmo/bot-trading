@@ -1,7 +1,7 @@
 {
  "alertes": [],
  "annonces": {
-  "essai": 1797944734,
+  "essai": 1797969143,
   "liste": [
    [
     1798032600,
@@ -12,16 +12,16 @@
     "Final GDP q/q"
    ]
   ],
-  "t": 1797944734
+  "t": 1797969143
  },
- "bilan": "",
+ "bilan": "2026-12-22",
  "histo": [],
  "matin": "",
- "offset": 352868645,
+ "offset": 352868646,
  "pannes": {},
  "reglages": {
   "auto": true,
-  "capital": 1000.0,
+  "capital": 3000.0,
   "mode": "actif",
   "pause": false,
   "pct": 1.0
@@ -38,7 +38,7 @@
  },
  "trades": {},
  "vu": {
-  "BTC": 1797943500,
-  "OR": 1797942600
+  "BTC": 1797967800,
+  "OR": 1797966900
  }
 }
