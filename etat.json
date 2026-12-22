@@ -1,0 +1,44 @@
+{
+ "alertes": [],
+ "annonces": {
+  "essai": 1797944734,
+  "liste": [
+   [
+    1798032600,
+    "Core PCE Price Index m/m"
+   ],
+   [
+    1798032600,
+    "Final GDP q/q"
+   ]
+  ],
+  "t": 1797944734
+ },
+ "bilan": "",
+ "histo": [],
+ "matin": "",
+ "offset": 0,
+ "pannes": {},
+ "reglages": {
+  "auto": true,
+  "capital": 1000.0,
+  "mode": "actif",
+  "pause": false,
+  "pct": 1.0
+ },
+ "tendance": {
+  "BTC:spot": {
+   "jour": 20809,
+   "sens": -1
+  },
+  "OR:futures": {
+   "jour": 20809,
+   "sens": -1
+  }
+ },
+ "trades": {},
+ "vu": {
+  "BTC": 1797943500,
+  "OR": 1797942600
+ }
+}
