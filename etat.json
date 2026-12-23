@@ -1,5 +1,8 @@
 {
- "alertes": [],
+ "alertes": [
+  "1798032600:Core PCE Price Index m/m",
+  "1798032600:Final GDP q/q"
+ ],
  "annonces": {
   "essai": 1798023328,
   "liste": [
@@ -39,6 +42,6 @@
  "trades": {},
  "vu": {
   "BTC": 1798029000,
-  "OR": 1798028100
+  "OR": 1798029000
  }
 }
