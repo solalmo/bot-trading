@@ -21,12 +21,7 @@
  "histo": [],
  "matin": "2026-12-25",
  "offset": 352868648,
- "pannes": {
-  "BTC": {
-   "dit": false,
-   "t": 1798190248
-  }
- },
+ "pannes": {},
  "reglages": {
   "auto": true,
   "capital": 3000.0,
