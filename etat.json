@@ -4,18 +4,14 @@
   "1798032600:Final GDP q/q"
  ],
  "annonces": {
-  "essai": 1798348580,
+  "essai": 1798359435,
   "liste": [
    [
-    1798032600,
-    "Core PCE Price Index m/m"
-   ],
-   [
-    1798032600,
-    "Final GDP q/q"
+    1798657200,
+    "FOMC Meeting Minutes"
    ]
   ],
-  "t": 1798348580
+  "t": 1798359435
  },
  "bilan": "2026-12-26",
  "histo": [],
