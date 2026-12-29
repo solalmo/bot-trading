@@ -27,17 +27,17 @@
  },
  "tendance": {
   "BTC:spot": {
-   "jour": 20815,
+   "jour": 20816,
    "sens": -1
   },
   "OR:futures": {
-   "jour": 20815,
+   "jour": 20816,
    "sens": -1
   }
  },
  "trades": {},
  "vu": {
-  "BTC": 1798500600,
+  "BTC": 1798501500,
   "OR": 1798500600
  }
 }
