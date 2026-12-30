@@ -1,7 +1,8 @@
 {
  "alertes": [
   "1798032600:Core PCE Price Index m/m",
-  "1798032600:Final GDP q/q"
+  "1798032600:Final GDP q/q",
+  "1798657200:FOMC Meeting Minutes"
  ],
  "annonces": {
   "essai": 1798652061,
